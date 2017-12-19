@@ -25,7 +25,7 @@
 </table>
 ```
 
-###2. Form
+### 2. Form
 
 ** Forms need the support of back end**
 
@@ -54,7 +54,7 @@
 
  ```
 
-###3.Labels
+### 3.Labels
 * add label before each input box as extra captions, also good for **Sight challenging users**
 * by using ***for*** and ***id*** attributes combined labels and inputs together
 ```
@@ -62,12 +62,12 @@
 	<input id="1" type="text" placeholder="username" name="a">
 ```
 
-###4.Form Validations(simple)
+### 4.Form Validations(simple)
 * 2 types of validation
     1. presence validation : adding "required" attribute --- for text and 
     2. form validation: "required" can do type checking for email
 
-###5.Dropdowns and Radio Buttons
+### 5.Dropdowns and Radio Buttons
 * radio button --- single choice
     * attributes:                   ***Should be include in a form!!!***
      * ***name*** : can only choose one from the group of same name radio buttons (单选)
@@ -88,5 +88,5 @@
    * select + option tags
    * attributes: ***name*** and ***value***
 
-###6.Textarea
+### 6.Textarea
 * attributes: ***rows*** and ***cols*** and ***name***
