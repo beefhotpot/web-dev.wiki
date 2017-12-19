@@ -42,7 +42,7 @@
  
  * ***Form tag***
  * Attributes: 
- *     1. **action** (where the form be sent)  **method** (get request/ send)
+ *     1. ***action*** (where the form be sent)  ***method*** (get request/ send)
      2. by adding *name* attribute, we give data names for better retrieving
  ```
  <form action="http://wikipedia.net" method="GET">
