@@ -7,7 +7,7 @@
 >     <tagName> Some content </tagName>
 > * Mozilla Developer Network (mdn) - stackflow for web dev
 
-###2. HTML Boilerplate
+### 2. HTML Boilerplate
 ```
 <!DOCTYPE html>	<!-- HTML5 newest version of html -->
 <html>
@@ -58,14 +58,14 @@
 	</ul>
 ```
 
-###5. div and spans
+### 5. div and spans
 > * div --- ***block level element***
 >     * generic container (group information together)
 >     * grouped in div - > share same style
 > * span -- ***in-line element, same as div***
 >
 
-###6.HTML Attributes
+### 6.HTML Attributes
 >* ```<tag name = "value"> </tag>```  ----> pass information in
 >* src
 >    * ```<img src="corgi.png">```   < no need for /img >
