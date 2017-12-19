@@ -1,6 +1,6 @@
 ##	L4 HTML Intermediate
 ### 1. HTML Table
-````
+```
 <table border="1">
 	<thead>
 	<tr>
@@ -24,7 +24,6 @@
 	</tbody>	
 </table>
 ```
-
 ### 2. Form
 
 ** Forms need the support of back end**
