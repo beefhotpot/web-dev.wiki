@@ -86,3 +86,9 @@
 ```
 
 ## Small Project: Bootstrap image Gallery
+1. Unsplash has countless awesome hi-resolution pictures
+2. Navbar-inverse make the navbar black
+3. include hi-resolution pictures within a div class of thumbnail can make it fit in the grid column
+4. Bootstrap has free glyphicons available, can add them in front of header and brand (in span)
+5. class navbar-fixed-top makes navbar always on the top of the webpage
+6. Setting paddings to the body can avoid nav bar covering the content, normally it should be set to 70px
