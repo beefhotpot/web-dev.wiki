@@ -15,7 +15,7 @@
   * Make navbar labels collapsed in mobile version : wrap in div class called : collapse navbar-collapse _set an id for the group_
   * Set up collapsed labels button : data-target = "#id"
 
-  '''
+```
 
        <nav class="navbar navbar-default">
 		<div class="container">
@@ -43,4 +43,44 @@
 		</div>
 	</nav>
 
-'''
+```
+## The Grid System
+1. Any container has 12 columns
+
+```
+
+   <div class="container">
+	<div class="row">
+		<div class="col-lg-2 ">COL LG 2</div>
+		<div class="col-lg-8 ">COL LG 8</div>
+		<div class="col-lg-2 ">COL LG 2</div>
+	</div>
+  </div>
+
+```
+2. Two main features
+* four sizes : 
+  * large (lg)
+  * Medium (md)
+  * Small (sm tablet)
+  * Xtra Small (xs mobile <768px)
+  **_Note: large layout setting is default as md setting. Normarlly we only care about md,sm_**
+
+```
+
+		<div class="col-md-3 col-sm-6 pink">Holiday!</div>
+
+```
+* Nested grid system:
+  * AKA. Add columns to one columns
+  * **_Remember to include in a new row when adding new columns to target column_**
+```
+
+		<div class="col-md-3 col-sm-6 pink">
+			<div class="row">
+				<div class="col-md-6 pink">First</div>
+				<div class="col-md-6 pink">Second</div>
+			</div>
+		</div>
+
+```
