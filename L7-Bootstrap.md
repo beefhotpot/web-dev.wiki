@@ -84,3 +84,5 @@
 		</div>
 
 ```
+
+## Small Project: Bootstrap image Gallery
